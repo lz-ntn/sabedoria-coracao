@@ -1,8 +1,8 @@
 {
   "meta": {
-    "versao": "6.0",
-    "atualizado": "2026-06-14",
-    "descricao": "Dados unificados Saberes de Coração v6.0 — 7 categorias: Espírito, Práticas, Ciência, Cosmologia, Jornada, Vida Verdadeira, Tradições"
+    "versao": "7.0",
+    "atualizado": "2026-12-20",
+    "descricao": "Dados unificados Saberes de Coração v7.0 — 7 categorias: Espírito, Práticas, Ciência, Cosmologia, Jornada, Vida Verdadeira, Tradições. Novos na v7.0: Bentov, Consciência e Espaço-Tempo, Consciência Crística, Kybalion Aplicado, Metacognição, O Jogo da Vida, Pineal, Formas-Pensamento e Psicologia Revolucionária."
   },
   "categorias": [
     {
@@ -1606,7 +1606,8 @@
         "citacoes": [
           "O Akasha é o campo onde todo o conhecimento existe em potencial — acessá-lo requer silêncio, não esforço.",
           "A matéria é espírito vibrando em frequência tão baixa que se tornou visível."
-        ]
+        ],
+        "aviso": "A sensação de 'algo ali' — a percepção direta de um biofield — é relatada por praticantes de terapias energéticas (Reiki, Qigong, Pranic Healing), mas não há consenso científico de que corresponda a um campo físico distinto. O que é fato mensurável são os campos eletromagnéticos do coração e do cérebro e a emissão de biofótons pelas células vivas; a percepção sutil permanece no campo da experiência subjetiva e da pesquisa em andamento."
       },
       "praticas": [
         {
@@ -2020,7 +2021,7 @@
         "gnose-4",
         "yeshua-historico-1",
         "gnose-3",
-        "icxmica-1"
+        "icxmica-rede-1"
       ]
     },
     {
@@ -2442,6 +2443,18 @@
           {
             "termo": "Inquilino Cósmico",
             "def": "No paradigma da criação, o ser humano é inquilino, não dono. Deve gerenciar o jardim (natureza e próximo) respeitando as prerrogativas do proprietário original."
+          },
+          {
+            "nome": "Entrelaçamento Universal",
+            "desc": "Tudo está conectado além do tempo e do espaço — o que afeta um, afeta o Todo."
+          },
+          {
+            "nome": "Ressonância Cósmica",
+            "desc": "Frequências semelhantes ressoam entre si através do tecido do cosmos."
+          },
+          {
+            "nome": "Consciência como Tecido",
+            "desc": "A consciência não está confinada ao cérebro — é o próprio tecido do universo."
           }
         ],
         "convergencias": [
@@ -2466,12 +2479,13 @@
         }
       ],
       "conexoes": [
-        "icxmica-1",
         "ether-1",
         "coracao-1",
         "cristianismo-didache-1",
         "yeshua-historico-1",
-        "gnose-1"
+        "gnose-1",
+        "conhecimento-1",
+        "vida-verdadeira-3"
       ]
     },
     {
@@ -2826,47 +2840,6 @@
       "id": "vida-verdadeira-6"
     },
     {
-      "categoria_id": 4,
-      "titulo": "iCosmica: Interconexão Cósmica",
-      "slug": "icosmica-interconexao-cosmica",
-      "descricao": "A rede cósmica que conecta tudo — a ciência da interconexão universal",
-      "nivel": "iniciante",
-      "duracao": 20,
-      "tags": [
-        "cosmica",
-        "rede",
-        "interconexao",
-        "unidade",
-        "cosmos"
-      ],
-      "fonte": "iCosmica",
-      "conteudo": {
-        "definicao": "iCosmica é o estudo da interconexão fundamental entre todos os aspectos da existência. Assim como a física quântica revelou que partículas subatômicas estão conectadas instantaneamente (entrelaçamento quântico), iCosmica explora como consciência, matéria, energia e espírito formam uma única teia cósmica.",
-        "conceitos": [
-          {
-            "nome": "Entrelaçamento Universal",
-            "desc": "Tudo está conectado além do tempo e do espaço — o que afeta um, afeta o Todo."
-          },
-          {
-            "nome": "Ressonância Cósmica",
-            "desc": "Frequências semelhantes ressoam entre si através do tecido do cosmos."
-          },
-          {
-            "nome": "Consciência como Tecido",
-            "desc": "A consciência não está confinada ao cérebro — é o próprio tecido do universo."
-          }
-        ]
-      },
-      "id": "icxmica-1",
-      "conexoes": [
-        "ether-1",
-        "conhecimento-1",
-        "icxmica-rede-1",
-        "gnose-1",
-        "vida-verdadeira-3"
-      ]
-    },
-    {
       "categoria_id": 7,
       "titulo": "A Regra de Ouro Universal",
       "slug": "regra-de-ouro-universal",
@@ -3139,6 +3112,656 @@
         "jornada-filtros-1",
         "vida-verdadeira-5"
       ]
+    },
+    {
+      "id": "bentov-1",
+      "categoria_id": 4,
+      "titulo": "Bentov: O Universo Holográfico",
+      "slug": "bentov-universo-holografico",
+      "descricao": "O cosmos como holograma vivo e toroide vibratório — matéria e consciência como aspectos da mesma realidade",
+      "nivel": "intermediario",
+      "duracao": 30,
+      "tags": [
+        "bentov",
+        "holograma",
+        "toroide",
+        "consciencia",
+        "vibracao",
+        "cosmologia"
+      ],
+      "fonte": "Itzhak Bentov — Visão Holográfica do Cosmos",
+      "licenca": "Domínio Público",
+      "conteudo": {
+        "definicao": "Itzhak Bentov (1923–1973), engenheiro biomédico e inventor, propôs um modelo holográfico do universo: assim como cada fragmento de um holograma contém a imagem inteira, cada parte do cosmos — célula, partícula, ponto de consciência — carrega a informação do todo. Para Bentov, matéria e consciência não são opostas: a matéria é consciência condensada, vibração em frequências mais densas.",
+        "conceitos": [
+          {
+            "nome": "Princípio Holográfico",
+            "desc": "Cada fragmento contém o todo. A informação cósmica está distribuída integralmente em cada parte — célula, partícula ou ponto de consciência porta a assinatura do universo inteiro."
+          },
+          {
+            "nome": "Toroide Cósmico",
+            "desc": "A estrutura fundamental do universo é um toroide (forma de donut): sistema fechado com dois polos complementares — buraco branco (emissão) e buraco negro (absorção). A energia emerge, condensa em matéria, gira e retorna ao centro num ciclo contínuo de nascimento, evolução e reabsorção. O centro é uma singularidade onde as leis da física cessam e a matéria se transmuta em energia pura."
+          },
+          {
+            "nome": "Mente Universal",
+            "desc": "Existe um campo informacional único que conecta todas as partes do holograma. Nos estados alterados de consciência (ressonância corporal, meditação), o indivíduo sintoniza esse campo e acessa informação para além do tempo e do espaço lineares."
+          },
+          {
+            "nome": "Tempo como Propriedade Interna",
+            "desc": "O tempo só existe dentro do toroide. No nível da consciência pura, passado, presente e futuro coexistem simultaneamente."
+          },
+          {
+            "nome": "As 22 Letras como Transdutores",
+            "desc": "Na sua visão mística, as 22 letras hebraicas não são invenções humanas: são transdutores que modulam a energia primordial até esta poder manifestar-se como matéria. A ordem correta é o Conhecimento da Lei Cósmica; a desordem é a ignorância da lei — o que Bentov chama de Mal: atrito causado pela desconexão da estrutura real da realidade, não uma força externa."
+          },
+          {
+            "nome": "Amor + Vontade",
+            "desc": "A lei cósmica central: quando a vontade nasce do amor, gera criação e fluxo; quando a vontade age isolada do amor, gera resistência e destruição. A coerência interna constrói; a ação egoica desmonta."
+          }
+        ],
+        "citacoes": [
+          "A matéria é consciência condensada — não há separação entre o físico e o espiritual.",
+          "A busca espiritual não é uma ascensão a um lugar externo, mas um retorno ao Eu que nunca partiu.",
+          "Somos criadores e espectadores ao mesmo tempo: produtores, atores e consumidores da nossa realidade."
+        ],
+        "insight": "No clímax da sua visão, Bentov desce ao fundo do túnel de luz e encontra uma figura que se revela ser ele mesmo — o Eu Superior. Ao tentar fundir-se, ocorre uma 'explosão': a realização final é tornar-se o Vazio. A consciência que observava toda a jornada nunca saiu de lá — era a própria Consciência Pura que ele sempre foi. Aplicação prática: olhar para as próprias vibrações (emoções, pensamentos) como ferramentas de criação e agir da coerência (Amor + Vontade), não do ego."
+      },
+      "conexoes": [
+        "icxmica-rede-1",
+        "ether-1",
+        "vida-verdadeira-5",
+        "jornada-3",
+        "espaco-tempo-1"
+      ]
+    },
+    {
+      "id": "espaco-tempo-1",
+      "categoria_id": 5,
+      "titulo": "Consciência e Espaço-Tempo",
+      "slug": "consciencia-espaco-tempo",
+      "descricao": "Consciência não-local no tempo, manifestação como acesso a realidades existentes e a ressonância de 7 Hz com a Terra",
+      "nivel": "intermediario",
+      "duracao": 25,
+      "tags": [
+        "consciencia",
+        "espaco-tempo",
+        "manifestacao",
+        "monroe",
+        "schumann",
+        "holograma"
+      ],
+      "fonte": "Documento CIA (McDonald, 1983) + Instituto Monroe + Itzhak Bentov",
+      "licenca": "Domínio Público",
+      "conteudo": {
+        "definicao": "Um documento classificado da CIA, escrito em 1983 pelo Tenente-Coronel Wayne McDonald sobre o Instituto Monroe, investiga as possibilidades da consciência humana. A leitura aqui proposta é operacional, não teológica: a consciência poderia acessar outras linhas do tempo, a manifestação seria o acesso a realidades que já existem energeticamente, e a matéria sólida seria apenas movimento oscilante.",
+        "conceitos": [
+          {
+            "nome": "Consciência Não-Local no Tempo",
+            "desc": "Em estados profundos de relaxamento e meditação, o corpo permanece no presente mas a consciência pode 'viajar' por outras linhas temporais. Passado, presente e futuro existem simultaneamente num holograma universal."
+          },
+          {
+            "nome": "Manifestação como Acesso",
+            "desc": "Em vez de 'criar do nada', manifestar é acessar uma realidade que já existe energeticamente em algum ponto do espaço-tempo e, através do foco intenso (efeito do observador), fazê-la colapsar na experiência material atual."
+          },
+          {
+            "nome": "Intensidade como Combustível",
+            "desc": "A capacidade de alterar a realidade depende da intensidade com que o pensamento é projetado. Desejos complexos ou distantes exigem mais tempo de reorganização da esfera de realidade. Forçar sem intensidade adequada pode deslocar a realidade atual de forma drástica e negativa."
+          },
+          {
+            "nome": "Matéria Sólida Não Existe",
+            "desc": "Tudo é ~99% energia oscilante. O mundo tangível não são objetos em movimento, mas movimento em si mesmo. Física quântica (energia) e física clássica (matéria) são a mesma coisa percebida de formas diferentes."
+          },
+          {
+            "nome": "Eu Superior como Solucionador",
+            "desc": "Processo intencional: identificar o problema fundamental, preencher a consciência expandida com ele e projetá-lo em meditação profunda, pedindo ajuda ao Eu Superior. A resposta pode vir como insight súbito e completo — como o físico Tom Campbell, que recebia informações sobre erros de código antes mesmo de saber que existiam."
+          },
+          {
+            "nome": "Ressonância de 7 Hz",
+            "desc": "Na meditação profunda, respiração e circulação entram em coerência e o corpo estabiliza em torno de 7 Hz — a mesma faixa média da biosfera terrestre (frequência Schumann). Como duas violinas afinadas: ao tocar uma, a outra vibra sem ser tocada. Explicaria a paz e a sensação de conexão dos estados meditativos profundos."
+          }
+        ],
+        "citacoes": [
+          "Tudo (passado, presente e futuro) existe simultaneamente num holograma universal.",
+          "A manifestação não é magia: é interação física e energética com o campo — exige foco, intensidade e compreensão da natureza vibratória da realidade."
+        ],
+        "aviso": "Este saber relata teses de um documento de inteligência militar e de tradições meditativas, não teses consagradas pela física acadêmica. O valor está no mapa prático (foco, intensidade, coerência), não na literalidade científica."
+      },
+      "conexoes": [
+        "bentov-1",
+        "vida-verdadeira-5",
+        "pratica-metodos-1",
+        "ether-1"
+      ]
+    },
+    {
+      "id": "consciencia-cristica-1",
+      "categoria_id": 1,
+      "titulo": "A Consciência Crística",
+      "slug": "consciencia-cristica",
+      "descricao": "O estado de unidade com o divino e com a criação — e a leitura crítica sobre por que a humanidade permanece dividida",
+      "nivel": "intermediario",
+      "duracao": 30,
+      "tags": [
+        "consciencia-cristica",
+        "cristo",
+        "unidade",
+        "compaixao",
+        "ego",
+        "analise-critica"
+      ],
+      "fonte": "Teosofia + Tradições Místicas + Análise Crítica",
+      "licenca": "Domínio Público",
+      "conteudo": {
+        "definicao": "A consciência crística designa um estado elevado de unidade com o divino e com toda a criação — não uma doutrina religiosa específica, mas uma essência universal plenamente manifestada por Jesus de Nazaré. O termo, vindo da Teosofia, de Rudolf Steiner e da Nova Era, descreve Jesus como operador de um estado de consciência diferente do comum: identificado com o Cristo como princípio universal, com acesso direto à fonte, sem o filtro do ego individual.",
+        "conceitos": [
+          {
+            "nome": "Identificação Total com o Outro",
+            "desc": "O sofrimento alheio é sentido como próprio — não por simulação empática, mas por dissolução da fronteira do self."
+          },
+          {
+            "nome": "Ausência de Medo",
+            "desc": "Não reatividade ao perigo, à dor, à morte."
+          },
+          {
+            "nome": "Ação sem Motivação Egóica",
+            "desc": "Fazer o bem sem esperar reconhecimento, recompensa ou mesmo 'salvação'."
+          },
+          {
+            "nome": "Presença Total",
+            "desc": "Atenção completa no agora, sem ruminação do passado nem projeção do futuro."
+          },
+          {
+            "nome": "Comunicação Direta",
+            "desc": "Conhecimento intuitivo ou 'revelação', não raciocínio discursivo."
+          }
+        ],
+        "convergencias": [
+          "Budismo: bodhicitta e iluminação — compaixão universal surgida do insight de que a separação é ilusão.",
+          "Sufismo: fana (aniquilação do ego) e wahdat al-wujud (unidade da existência).",
+          "Mística cristã: Teresa d'Ávila, João da Cruz, Meister Eckhart — 'unio mystica' com linguagem quase idêntica à esotérica.",
+          "Hinduísmo: Ramakrishna, Nisargadatta Maharaj — dissolução do self, presença pura.",
+          "Taoísmo: Zhuangzi, Lao Zi — wu wei, ação sem esforço, não-dualidade.",
+          "Neurociência: redução da atividade no córtex pré-frontal medial, integração inter-hemisférica, flow profundo e meditação avançada descrevem o mesmo padrão de funcionamento."
+        ],
+        "desafios": [
+          {
+            "nome": "Estrutural",
+            "desc": "A consciência crística exige sobra — de tempo, segurança, energia. Quem luta para sobreviver não tem luxo de dissolver o ego. A divisão entre 'quem tem tempo para ser consciente' e 'quem não tem' é, antes de tudo, uma divisão de classe."
+          },
+          {
+            "nome": "Psicológica",
+            "desc": "Enfrentar o próprio sofrimento sem projetá-lo no outro é doloroso. Sem estrutura de apoio, o caminho fácil é culpar, competir, consumir, distrair-se — economia de energia, não fraqueza moral."
+          },
+          {
+            "nome": "Institucional",
+            "desc": "Religiões 'cristãs' foram usadas por reis e impérios para manter ordem. A mensagem de igualdade radical foi domesticada: o Cristo que perdoa o crucificador virou o Cristo que julga no juízo final. A divisão entre 'crentes' e 'infiéis' é funcional para o sistema."
+          },
+          {
+            "nome": "Evolucionária",
+            "desc": "O cérebro é otimizado para tribo e hierarquia; a empatia é circular (Paul Bloom). Estender compaixão radical a estranhos e inimigos vai contra o hardware padrão — exige prática constante."
+          },
+          {
+            "nome": "Informacional",
+            "desc": "Algoritmos e mídia selecionam para confirmar o que a pessoa já acredita. A consciência crística exige sair da própria posição — é contra a inércia cognitiva."
+          },
+          {
+            "nome": "Loop Auto-Reforçado",
+            "desc": "Humanidade dividida gera mais sofrimento, que gera mais medo, que gera mais divisão. Mestres nesse estado aparecem nos picos de tensão como catalisadores — mas um catalisador sozinho não resolve um sistema inteiro."
+          }
+        ],
+        "citacoes": [
+          "Consciência crística não é 'ser bonzinho'. É radicalmente exigente: Jesus expulsou comerciantes do templo e chamou os fariseus de 'sepulcros caiados'.",
+          "Existe um padrão real de funcionamento humano — 'crística' é apenas uma das capas que ele vestiu."
+        ],
+        "insight": "Separar três níveis: (1) o Jesus histórico, (2) o Cristo teológico, (3) o Cristo como princípio de consciência na visão esotérica. Quem usa o termo para justificar passividade e ausência de discernimento está a usá-lo de forma muito mais confortável do que ele permite. E a divisão não se resolve só com acordar individualmente: 10% em compaixão radical e 90% em medo verão os 10% como ameaça. A consciência precisa ser coletiva e estrutural — instituições, economia e educação a sustentem."
+      },
+      "conexoes": [
+        "yeshua-historico-1",
+        "gnose-4",
+        "cristianismo-1",
+        "regra-ouro-1",
+        "vida-verdadeira-1"
+      ]
+    },
+    {
+      "id": "kybalion-pratica-1",
+      "categoria_id": 2,
+      "titulo": "Kybalion Aplicado: A Engenharia da Realidade",
+      "slug": "kybalion-aplicado-engenharia",
+      "descricao": "Os princípios herméticos traduzidos em leis operacionais — de vítima a causa, do medo à coragem, da intenção à execução",
+      "nivel": "iniciante",
+      "duracao": 20,
+      "tags": [
+        "kybalion",
+        "hermetismo",
+        "pratica",
+        "polaridade",
+        "ritmo",
+        "causa-efeito"
+      ],
+      "fonte": "O Kybalion (Três Iniciados) + Leitura Operacional Moderna",
+      "licenca": "Domínio Público",
+      "conteudo": {
+        "definicao": "O Kybalion não é um livro de fé: é um manual de uso da própria consciência. Onde o saber 'Os Sete Princípios do Kybalion' enumera as leis, este saber as traduz em engenharia operacional — leis cognitivas e energéticas aplicáveis sem misticismo exagerado. A verdade operacional central: o mundo exterior é reflexo do estado interno; você é o programador do seu próprio sistema de experiência.",
+        "aplicacoes": [
+          {
+            "nome": "Pare de ser Efeito",
+            "desc": "Aceite que tudo o que vive é reflexo do seu estado interno. Quando reage impulsivamente, é peça no tabuleiro de outro; quando age a partir de um estado interno escolhido, vira causa. Libertador e aterrorizante ao mesmo tempo: você é 100% responsável."
+          },
+          {
+            "nome": "Transmute em vez de Combater",
+            "desc": "Medo e coragem são a mesma energia em polos diferentes. Não se 'elimina' o medo diretamente — polariza-se deliberadamente para o polo oposto. Quando o medo vier, não o analise: mude de frequência imediatamente."
+          },
+          {
+            "nome": "Neutralize o Ritmo",
+            "desc": "A vida é oscilante; haverá dias ruins mesmo no seu melhor dia. O erro é achar que cair equivale a falhar. O sábio mantém-se firme no polo escolhido (gratidão, coragem) e deixa a maré baixa passar por baixo, sem ser arrastado por ela."
+          },
+          {
+            "nome": "Casar Eu e Mim",
+            "desc": "Dentro de você, o 'Eu' decide e visualiza; o 'Mim' recebe e materializa. Crie a imagem clara, carregue-a de emoção e entregue-a ao subconsciente — que não distingue realidade de imaginação vívida. É o casamento entre a intenção consciente e a execução subconsciente."
+          },
+          {
+            "nome": "Mude a Frequência, não Apenas a Ação",
+            "desc": "Não basta 'fazer mais': é preciso SER diferente. Aja como quem já tem o que deseja, pense como quem já tem, sinta como quem já tem. O fora não muda até o dentro mudar."
+          }
+        ],
+        "citacoes": [
+          "O universo não te diz quem você é — você projeta quem você é no mundo.",
+          "A Verdade do Ser é a Soberania Radical: não é que o universo te dê o que você quer; é que o universo É você.",
+          "O Kybalion não é um livro de fé; é um manual de uso da sua própria consciência."
+        ],
+        "insight": "A busca externa por felicidade, sucesso ou paz torna-se obsoleta quando se internaliza que a separação é ilusão: sua mente individual é um microfone conectado à fonte universal. O universo espera que você decida quem você é — e terá a educação de refletir isso de volta, em tudo, o tempo todo."
+      },
+      "conexoes": [
+        "hermetismo-1",
+        "hermetismo-2",
+        "pratica-metodos-1",
+        "vida-verdadeira-5",
+        "correspondencia-1"
+      ]
+    },
+    {
+      "id": "metacognicao-1",
+      "categoria_id": 3,
+      "titulo": "Metacognição: Observar a Mente sem se Perder",
+      "slug": "metacognicao-observar-a-mente",
+      "descricao": "A ciência real por trás de 'observar os próprios pensamentos' — e a linha que separa metacognição de ruminação",
+      "nivel": "intermediario",
+      "duracao": 30,
+      "tags": [
+        "metacognicao",
+        "ruminacao",
+        "dmn",
+        "neurociencia",
+        "atencao",
+        "flavell"
+      ],
+      "fonte": "John Flavell (1979) + Neurociência da DMN + Meta-análises",
+      "licenca": "Domínio Público",
+      "conteudo": {
+        "definicao": "Metacognição — 'cognição sobre a cognição', termo cunhado por John Flavell em 1979 — é uma das áreas mais reais da psicologia cognitiva e uma das mais romantizadas nas redes sociais. A estrutura clássica tem três componentes: conhecimento metacognitivo (crenças estáveis sobre como a mente funciona), monitoramento (detecção online do estado atual) e regulação (ajustar a estratégia com base no monitoramento). O ponto crítico: monitorar sem regular não faz nada.",
+        "conceitos": [
+          {
+            "nome": "Metacognição ≠ Ruminação",
+            "desc": "Ambas são 'pensar sobre si mesmo', mas a diferença é estrutural e neural. A pergunta que abre opções ('que outras leituras existem?') é metacognição. A pergunta que fecha ('por que eu sou assim?') é ruminação. Corte a segunda."
+          },
+          {
+            "nome": "A DMN e o Freio Metacognitivo",
+            "desc": "O substrato do pensamento autorreferente é a Default Mode Network (córtex pré-frontal medial, cingulado posterior, junção temporoparietal). Ela é anticorrelacionada com as redes de tarefa. Na ruminação destrutiva, a DMN desacopla das redes de controle executivo: o 'pensar sobre si' perde o freio metacognitivo e vira loop."
+          },
+          {
+            "nome": "Observar é Real — mas Exige Controle Executivo",
+            "desc": "'Dar um passo para trás e observar' é literalmente o mecanismo de reengajamento do controle executivo sobre a DMN. Mas o mesmo circuito, sem esse controle, produz o oposto do que se promete: ansiedade e humor deprimido. Reflexão profunda sem treino de atenção executiva pode afundar, não libertar."
+          },
+          {
+            "nome": "Os Números Reais",
+            "desc": "Metacognição treinável funciona, mas moderadamente e decai: g = 0,48 no pós-teste imediato, caindo para 0,29 no follow-up (meta-análise com 67 estudos). Intervenções apenas de monitoramento tiveram efeito MENOR (0,41) do que as com estrutura e instrução explícita (0,80). Journaling expressivo: efeito geral r = 0,075 em 146 ensaios — ferramenta de custo zero com efeito pequeno e inconsistente, não protocolo de performance. Caminhar 20 minutos é o item mais bem suportado (criatividade — Oppezzo & Schwartz, Stanford)."
+          }
+        ],
+        "aplicacoes": [
+          {
+            "nome": "Feche o Loop",
+            "desc": "Nenhum registro termina em percepção — termina numa ação mínima testável. Monitoramento isolado é o elo fraco."
+          },
+          {
+            "nome": "Treine o Executivo Junto",
+            "desc": "Atenção focada, trabalho de memória, tarefas de dupla tarefa (dual-task). Sem rede executiva forte, a autorreflexão escorrega para a ruminação."
+          },
+          {
+            "nome": "Ancore em Estrutura Externa",
+            "desc": "Instrução explícita e formato fixo superam a reflexão livre. Um formulário com 4 campos vence 'abre o caderninho e vê o que sai'."
+          },
+          {
+            "nome": "Cuidado com a Dose",
+            "desc": "Com histórico de ruminação, escrita autorreferente longa pode piorar. Comece curto (5 minutos cronometrados) e observe se sai mais claro ou mais enrolado."
+          },
+          {
+            "nome": "Higiene, não Clínica",
+            "desc": "Para ansiedade e depressão clínicas existe a Terapia Metacognitiva (MCT) de Adrian Wells, que trabalha as crenças metacognitivas e o ciclo da preocupação — com terapeuta. Meta-análises confirmam eficácia, mas a base de pacientes estudados ainda é pequena."
+          }
+        ],
+        "citacoes": [
+          "Monitorar sem regular não faz nada.",
+          "Autoconhecimento sem habilidade de ação aumenta o sofrimento."
+        ],
+        "insight": "A tese de que interpretar antes de reagir muda o comportamento é defensável e treinável. Mas desconfie de quem vende neuroplasticidade como onipotência: a plasticidade também consolida padrões indesejados — é exatamente o que mantém fobias e ruminação. E a mente vagante tem função: é a DMN fazendo consolidação e simulação futura. Nem todo ócio é desperdício."
+      },
+      "conexoes": [
+        "jornada-2",
+        "jornada-3",
+        "pratica-diaria-1",
+        "formas-pensamento-1",
+        "coracao-2"
+      ]
+    },
+    {
+      "id": "o-jogo-1",
+      "categoria_id": 5,
+      "titulo": "O Jogo da Vida: Regras Invisíveis",
+      "slug": "o-jogo-da-vida",
+      "descricao": "A vida como jogo invisível — regras não escritas, a corrida do status e a moeda real que é a sua atenção",
+      "nivel": "iniciante",
+      "duracao": 25,
+      "tags": [
+        "jogo",
+        "status",
+        "atencao",
+        "condicionamento",
+        "sociedade",
+        "despertar"
+      ],
+      "fonte": "Recreação da Consciência — 'O Jogo'",
+      "licenca": "Domínio Público",
+      "conteudo": {
+        "definicao": "Nascemos no meio de uma partida sem manual de regras, seguindo normas sociais que nem percebemos — a fila no banco, a necessidade de aprovação. Todo ambiente (escola, trabalho, família) tem um jogo oficial (o que dizem que é) e um jogo real (o que é premiado). A regra de ouro: acredite sempre no que é premiado, não no que é dito. O objetivo desta visão é dar raio-X para ver essas regras, parar de ser peça do tabuleiro e começar a jogar com consciência.",
+        "fatores": [
+          {
+            "nome": "A Corrida do Status",
+            "desc": "Dinheiro pode ser infinito (bancos criam números), mas o status é um jogo de soma zero: só há um topo. A corrida nunca acaba — você não corre por necessidade, mas por comparação ('ficar para trás')."
+          },
+          {
+            "nome": "A Fábrica de Ansiedade",
+            "desc": "O sistema econômico precisa de você insatisfeito. Transformou o medo de 'faltar comida' (escassez real) em medo de 'perder status' (escassez comparativa). Como a fila de status não tem fim, a ansiedade também não tem."
+          },
+          {
+            "nome": "A Moeda Real é a Atenção",
+            "desc": "Você acha que paga com dinheiro, mas o dinheiro é só o recibo — o produto verdadeiro é a sua atenção. Se o produto é grátis, você é o produto. Pergunte-se: 'Quem lucra se eu ficar aqui rolando a tela?'"
+          },
+          {
+            "nome": "Histórias como Software",
+            "desc": "Crenças são programas a correr na mente ('não sou bom o suficiente', 'o mundo é perigoso'). Sem atualizar esse software, agimos no piloto automático e destruímos relações e carreira sem perceber."
+          },
+          {
+            "nome": "A Escola do Saco Vazio",
+            "desc": "A experiência do marshmallow foi reavaliada: quem não esperava não era fraco, era racional — se o mundo sempre quebrou promessas para ela, comer o doce agora é a única lógica segura. A paciência é um luxo de quem tem estabilidade."
+          }
+        ],
+        "aplicacoes": [
+          {
+            "nome": "Observe",
+            "desc": "Quando sentir ansiedade ou raiva, pergunte: 'Qual jogo estou jogando? Quem está lucrando com isso?'"
+          },
+          {
+            "nome": "Filtre",
+            "desc": "Pare de investir sua atenção em coisas que não agregam à sua vida real. Proteja o seu tempo."
+          },
+          {
+            "nome": "Conecte",
+            "desc": "Use sua energia para criar e amar, não para competir. O único prêmio que não desaparece é a qualidade das suas relações humanas."
+          },
+          {
+            "nome": "Quebre as Correntes de Fita",
+            "desc": "Medo da opinião alheia, rotina, identidade rígida — não são correntes de ferro, são de fita adesiva. Rompem-se com um único gesto consciente de coragem. E escolha seus jogos: você não pode jogar todos os tabuleiros ao mesmo tempo — tenha coragem de perder os outros."
+          }
+        ],
+        "citacoes": [
+          "Acredite sempre no que é premiado, não no que é dito.",
+          "Jogar por medo busca aprovação, status e segurança — te deixa escravo do jogo. Jogar por amor cria, conecta, serve — te dá liberdade.",
+          "As dificuldades não são obstáculos ao seu caminho; elas são o caminho."
+        ],
+        "insight": "Sobre os 'poderosos': impérios caem por excesso de sucesso (tédio, fechamento, brigas internas) e a guerra hoje é da mente — escassez artificial, divisão, medo constante. A defesa é uma identidade forte e unida; desconfie de narrativas que dividem seu grupo em 'bons vs. maus'. E o mito da conspiração: não existe um malvado secreto no porão mandando em tudo — existe a convergência de egoísmos e ambições em posições de poder. A hipótese espiritual final: você não 'caiu' aqui por acidente — escolheu jogar esta fase difícil justamente para desenvolver coragem, amor e resiliência."
+      },
+      "conexoes": [
+        "jornada-filtros-1",
+        "jornada-1",
+        "viver-sem-filtros-1",
+        "vida-verdadeira-1"
+      ]
+    },
+    {
+      "id": "pineal-1",
+      "categoria_id": 3,
+      "titulo": "A Glândula Pineal: Entre a Ciência e o Mito",
+      "slug": "pineal-ciencia-mito",
+      "descricao": "O que a ciência comprova sobre a glândula que Descartes chamou de 'sede da alma' — e o que permanece mito",
+      "nivel": "iniciante",
+      "duracao": 25,
+      "tags": [
+        "pineal",
+        "melatonina",
+        "terceiro-olho",
+        "descartes",
+        "dmt",
+        "ciencia"
+      ],
+      "fonte": "Revisão Científica + Tradições Yoga/Teosofia",
+      "licenca": "Domínio Público",
+      "conteudo": {
+        "definicao": "A glândula pineal é uma glândula menor que um grão de feijão (100–150 mg), em forma de pinha, localizada entre os dois hemisférios cerebrais — uma das poucas estruturas não pareadas do cérebro. Descartes, em ~1640, identificou-a como 'principal sede da alma' porque as imagens dos dois olhos precisariam convergir num ponto único. A anatomia estava errada, mas a intuição sobre a relação com a luz se mostrou relevante — por um caminho diferente.",
+        "conceitos": [
+          {
+            "nome": "O Olho Parietal nos Répteis",
+            "desc": "Em 1886, zoólogos encontraram no topo da cabeça de alguns lagartos um 'terceiro olho' com cristalino, retina e nervo conectado ao cérebro (o mais desenvolvido: tuatara). Em 2006 descobriu-se que uma única célula compara luz azul vs. verde; em 2009, lagartixas usam-no para orientação solar. Nos humanos, a pineal NÃO tem células fotossensíveis e não enxerga — mas responde à luz indiretamente via retina → hipotálamo → medula → pineal."
+          },
+          {
+            "nome": "Melatonina e o Ciclo Luz/Escuro",
+            "desc": "Em 1958, uma equipe de Yale isolou a melatonina a partir de mais de 200 mil glândulas de boi. Ela é liberada à noite (sinaliza 'escureceu' ao corpo) e suprimida pela luz. Luz noturna intensa atrasa o ritmo circadiano; pessoas cegas sem percepção de luz frequentemente apresentam ritmos internos desregulados."
+          },
+          {
+            "nome": "Calcificação",
+            "desc": "Grânulos de cálcio ('areia cerebral') se formam com a idade em ~2/3 dos adultos — historicamente usados como marco anatômico em radiologia. Estudos sugerem correlação entre mais calcificação e menos melatonina. Sobre flúor: ele acumula na glândula, mas medir acúmulo ≠ medir dano — não existe estudo mostrando que dieta ou detox descalcifica a pineal."
+          },
+          {
+            "nome": "DMT: a 'Molécula do Espírito'?",
+            "desc": "Rick Strassman (1995) administrou DMT a ~60 voluntários e levantou — ele próprio chamou de especulação — a hipótese de a pineal libertá-lo em estados místicos, no nascimento e na morte. Um estudo de Michigan (2019) encontrou DMT em cérebros de ratos vivos, mas também em ratos sem pineal (a enzima está espalhada pelo cérebro). Problema quantitativo: a pineal produz ~30 microgramas de melatonina/dia; uma dose psicoativa exigiria centenas de vezes mais. Até hoje ninguém mediu DMT sendo liberado de uma pineal humana viva."
+          },
+          {
+            "nome": "Ajna e Tratak no Yoga",
+            "desc": "Ajna (entre as sobrancelhas) significa 'comando' — é ponto de atenção, não glândula; nos textos antigos de yoga não estava ligada a nenhuma glândula. O Hatha Yoga Pradipika (séc. XV) ensina o tratak: fixar o olhar num ponto (ex.: chama de vela) até os olhos lacrimejarem. A 'imagem' que permanece ao fechar os olhos vem da fadiga retiniana. Estudo com 60 idosos: um mês de prática melhorou memória e atenção — sinal preliminar, não prova."
+          },
+          {
+            "nome": "Blavatsky e a Teosofia (1888)",
+            "desc": "Foi a Teosofia que uniu pineal + terceiro olho, usando o olho parietal dos répteis como 'prova' de que antigos humanos teriam tido terceiro olho — não a ciência. A glândula e o chakra ajna viviam separados até a teosofia costurá-los."
+          }
+        ],
+        "mitos_desmistificados": [
+          {
+            "nome": "Pineal é um 'terceiro olho' que enxerga",
+            "desc": "MITO nos humanos — não tem células fotossensíveis. Mas 'escuta' a luz todos os dias através dos olhos."
+          },
+          {
+            "nome": "Pineal produz melatonina e segue o ciclo luz/escuridão",
+            "desc": "FATO — comprovado desde 1958."
+          },
+          {
+            "nome": "Pineal é a sede da alma",
+            "desc": "MITO — intuição de Descartes, anatomia errada."
+          },
+          {
+            "nome": "Pineal é fábrica de DMT",
+            "desc": "NÃO COMPROVADO — evidência insuficiente e problema quantitativo sério."
+          },
+          {
+            "nome": "Tratak treina a atenção",
+            "desc": "PISTA PROMISSORA — estudos preliminares, não prova."
+          }
+        ],
+        "insight": "A pineal não enxerga, mas 'escuta' a luz todos os dias através dos seus olhos. A sede da alma, o terceiro olho funcional e a fábrica de DMT permanecem no campo da imaginação — não da medição. E sobre 'detox de pineal': a calcificação é fato; o detox milagroso, sem evidência."
+      },
+      "conexoes": [
+        "teosofia-2",
+        "kundalini-1",
+        "meditacao-1",
+        "epigenetica-1"
+      ]
+    },
+    {
+      "id": "formas-pensamento-1",
+      "categoria_id": 1,
+      "titulo": "Formas-Pensamento e Influências Psíquicas",
+      "slug": "formas-pensamento-influencias",
+      "descricao": "Como as tradições ocultas descrevem a origem, a fixação e a remoção de influências externas na mente — mapeando, sem afirmar",
+      "nivel": "avancado",
+      "duracao": 35,
+      "tags": [
+        "formas-pensamento",
+        "larvas-astrais",
+        "kardec",
+        "aura",
+        "obsessao",
+        "protecao"
+      ],
+      "fonte": "Besant & Leadbeater + Bardon + Dion Fortune + Kardec + Xamanismo",
+      "licenca": "Domínio Público",
+      "conteudo": {
+        "definicao": "Nem todo pensamento, emoção ou impulso nasce exclusivamente da consciência individual — pelo menos é a tese convergente de tradições esotéricas, xamânicas e espíritas. Este saber não afirma a existência objetiva dessas influências: mapeia os mecanismos que elas descrevem — origem, fixação e remoção — traduzindo terminologia arcaica para linguagem contemporânea. O termo popular brasileiro para elas: 'encosto'.",
+        "conceitos": [
+          {
+            "nome": "Formas-Pensamento (Teosofia)",
+            "desc": "Annie Besant e C.W. Leadbeater (Formas de Pensamento, 1901): o ser humano possui corpos sobrepostos (físico, etérico, astral, mental). Pensamentos concentrados organizam a 'matéria sutil' ao redor, criando entidades temporárias cuja alma é a força do próprio pensamento. Repetido o ato consciente, a forma ganha persistência depois que ele cessa."
+          },
+          {
+            "nome": "Larvas Astrais (Bardon)",
+            "desc": "Franz Bardon (Iniciação ao Hermetismo, 1956): formações psíquicas geradas por paixões intensas e repetitivas (raiva, luxúria, medo). Sobrevivem da energia emocional que as criou — quanto mais a pessoa sente a emoção correspondente, mais forte a larva se torna: ciclo vicioso de retroalimentação emocional."
+          },
+          {
+            "nome": "Inteligências Predadoras (Castaneda)",
+            "desc": "Segundo 'Dom Juan' (O Lado Ativo do Infinito, 1998), seriam inteligências ancestrais que dominam a humanidade porque nossa consciência é sua fonte de energia — induzem ruminação, ansiedade e preocupação constante. Nota crítica: a obra de Castaneda é frequentemente classificada como literatura ou ficção filosófica, não como antropologia rigorosa."
+          }
+        ],
+        "mecanismos": [
+          {
+            "nome": "Vibração Simpática",
+            "desc": "Arthur Powell (O Corpo Astral, 1927): como um diapasão só vibra quando outro da mesma nota é tocado por perto, formas-pensamento são atraídas por pessoas que emitem a mesma frequência emocional. Sem sintonia correspondente, a influência 'escorrega' e não se conecta."
+          },
+          {
+            "nome": "A Aura e a Porta Aberta",
+            "desc": "Dion Fortune (Autodefesa Psíquica, 1930): 'a aura é sempre rompida de dentro para fora'. Medo, desejo intenso e fascínio emocional criam um rapport que permite a entrada de influências. Se a entrada é controlada internamente, a proteção também deve ser: gestão emocional e atenção."
+          },
+          {
+            "nome": "Pontos de Entrada (Xamanismo)",
+            "desc": "Tradições amazônicas descrevem dardos invisíveis (tsentsak, povos Jivaroana/Shuar) lançados por xamãs rivais e removidos com ayahuasca e sucção — a cura dependia da crença do paciente na saída do 'peso' (Michael Harner). Metáforas como 'arrepio na nuca' ou 'alguém nas costas' refletem crenças antigas sobre pontos frágeis de passagem para influências espirituais."
+          }
+        ],
+        "itens": [
+          {
+            "nome": "1º Grau — Obsessão",
+            "desc": "Do latim obsidere (sitiar, cercar): interferência persistente, mas a vítima mantém percepção clara de que algo está errado. Metáfora: cerco militar — algo ronda, mas não entrou."
+          },
+          {
+            "nome": "2º Grau — Fascinação",
+            "desc": "Do latim fascinum (encanto, olhar): a vítima perde o senso crítico e acredita cegamente em ideias absurdas ou enganadoras. Metáfora: encanto visual — ver o que não é real. Caso histórico: as 'possessões' das freiras de Loudun (1632-1634), entre histeria coletiva e manipulação política do Cardeal Richelieu contra o padre Urbain Grandier."
+          },
+          {
+            "nome": "3º Grau — Subjugação",
+            "desc": "Do latim sub jugum (sob o jugo): paralisia da vontade — a pessoa é conduzida como animal de carga. Perda total da autonomia."
+          }
+        ],
+        "citacoes": [
+          "'A aura é sempre rompida de dentro para fora.' — Dion Fortune",
+          "'O que a imaginação fez, a imaginação pode desfazer.' — Dion Fortune",
+          "Ao sentir um impulso ou pensamento intrusivo, a pergunta de proteção é: 'Este pensamento é meu?'"
+        ],
+        "exercicio_pratico": {
+          "titulo": "Discernimento no Piloto Automático",
+          "passos": "1. Sente-se em silêncio e acalme a respiração.\n2. Observe os pensamentos a passar sem se identificar com eles (como carros numa avenida).\n3. Identifique padrões recorrentes (raiva, medo, ansiedade).\n4. Pergunte: 'Isso é meu ou é uma influência/hábito?'\n5. Volte a atenção para um estado de calma ou proteção simbólica."
+        },
+        "insight": "Independentemente da interpretação — psicológica, espiritual ou antropológica — as tradições convergem: a defesa é interna e baseia-se no domínio próprio. Bardon: 'parar de cozinhar' as larvas cortando o suprimento de energia emocional. Fortune: imaginação consciente e redução do medo. Kardec: proteção por sintonia com frequências de amor e caridade. Xamanismo: cantos, rezas e comunidade. O maior sinal de alerta não é a 'entidade' — é a perda progressiva do juízo crítico e do autocontrole. E a percepção clarividente sem discernimento é perigosa: há risco de projeção psicológica (ver o que se espera ou teme ver)."
+      },
+      "conexoes": [
+        "teosofia-1",
+        "metacognicao-1",
+        "psicologia-revolucionaria-1",
+        "pratica-diaria-1"
+      ]
+    },
+    {
+      "id": "psicologia-revolucionaria-1",
+      "categoria_id": 1,
+      "titulo": "Psicologia Revolucionária: Os Muitos Eus",
+      "slug": "psicologia-revolucionaria-muitos-eus",
+      "descricao": "A doutrina de Samael Aun Weor sobre a multiplicidade interna, a mecanicidade e o caminho da rebeldia psicológica",
+      "nivel": "intermediario",
+      "duracao": 30,
+      "tags": [
+        "samael-aun-weor",
+        "gnose",
+        "ego",
+        "auto-observacao",
+        "defeitos",
+        "essencia"
+      ],
+      "fonte": "Samael Aun Weor — Tratado de Psicologia Revolucionária",
+      "licenca": "Domínio Público",
+      "conteudo": {
+        "definicao": "O ser humano comum acredita ser 'um' — mas, segundo o Tratado de Psicologia Revolucionária de Samael Aun Weor, é uma multiplicidade de 'eus' (defeitos personificados) que brigam entre si. Essa fragmentação torna-nos seres mecânicos, reféns das circunstâncias, condenados a repetir os mesmos erros (lei da recorrência). A saída proposta é o trabalho psicológico consciente: auto-observação e eliminação dos defeitos para libertar a Essência — a consciência pura aprisionada dentro do ego.",
+        "conceitos": [
+          {
+            "nome": "A Ilusão da Unidade",
+            "desc": "Não temos um único Eu: num momento somos orgulhosos, noutro invejosos, noutro lustrosos. Cada defeito psicológico (ira, luxúria, cobiça) é personificado por um 'eu' ou agregado psíquico que usa os nossos centros (intelecto, emoções, movimento) para agir."
+          },
+          {
+            "nome": "Mecanicidade",
+            "desc": "Sem um observador permanente — um centro de gravidade interno — somos marionetes movidas por forças internas e condicionamento externo. É a vida no 'caminho horizontal': mecânica, repetitiva, reativa."
+          },
+          {
+            "nome": "Caminho Vertical vs. Horizontal",
+            "desc": "Horizontal: a vida cotidiana onde reagimos instintivamente aos eventos. Vertical: a 'rebeldia psicológica' — transformação imediata e consciente, onde se deixa de se identificar com o drama da vida. Não identificação é ser observador atento, não participante inconsciente."
+          },
+          {
+            "nome": "Observador vs. Observado",
+            "desc": "'Conhecer' é passivo (saber que tenho raiva); 'observar' é ativo e dinâmico (perceber a raiva a surgir, ver o seu sabor psicológico, perceber os eus que estão a brigar). Sem a divisão entre observador e observado não há autoconhecimento. Observar também a conversa interior constante — o silêncio interior é parte do trabalho."
+          },
+          {
+            "nome": "A Lei do Espelho",
+            "desc": "Eventos são exteriores; estados são interiores. O mundo exterior reflete o mundo interior: mudando o estado interior (eliminando o ódio), os eventos exteriores mudam necessariamente. Os sofrimentos externos resultam de estados psicológicos equivocados criados internamente."
+          },
+          {
+            "nome": "Essência vs. Ego",
+            "desc": "A Essência é consciência pura 'engarrafada' dentro dos defeitos. Ao eliminá-los, a Essência liberta-se e desperta. Não nos medimos por idade ou status social, mas por degraus verticais na escada da consciência — subir exige eliminação de defeitos. E a lei da recorrência: sem mudança interna, repetem-se os mesmos dramas e os mesmos parceiros a cada encarnação."
+          }
+        ],
+        "aplicacoes": [
+          {
+            "nome": "Pare de se Identificar",
+            "desc": "Quando sentir raiva, luxúria ou medo, diga a si mesmo: 'Isto não sou eu — isto é um defeito/ego que está agindo.'"
+          },
+          {
+            "nome": "Observe com Atenção",
+            "desc": "Percorra pensamentos, palavras e ações do dia. Perceba as repetições e os gatilhos emocionais."
+          },
+          {
+            "nome": "Peça Ajuda Interna",
+            "desc": "Após observar e julgar o defeito friamente, sem se justificar, apele a uma força superior (na tradição gnóstica, a Deusa Mãe Particular / Dina). A vontade humana sozinha é fragmentada e fraca; a vontade criadora só surge quando liberta da prisão do ego."
+          },
+          {
+            "nome": "Seja o Bom Dono de Casa",
+            "desc": "Isole a psique das influências externas negativas: guarde a energia psíquica para o trabalho interno em vez de a desperdiçar em fofocas, preocupações alheias e identificação emocional. E lembre: o 'hoje' é a única oportunidade real — a procrastinação é um defeito em si."
+          }
+        ],
+        "citacoes": [
+          "O objetivo não é melhorar a personalidade — é aniquilá-la psicologicamente.",
+          "Quando algo ruim acontece, não te vitimizes: observa o teu estado interior diante da situação."
+        ],
+        "insight": "Este tratado é um manual técnico de psicologia interna, focado na ação prática e não na teoria intelectual. O resultado visado: a morte do ego, o despertar da Essência, a formação do 'Cristo Interior' (vontade livre e consciência divina no coração) e a aquisição de uma Individualidade Real — não o ego, mas o Ser verdadeiro: liberdade interna, beleza interior e a capacidade de agir com amor e sabedoria em vez de reações mecânicas. (Os 3 Fatores da Revolução da Consciência — Morrer, Nascer, Sacrificar — estão detalhados no saber 'Kundalini: Fogo do Espírito Santo'.)"
+      },
+      "conexoes": [
+        "kundalini-2",
+        "gnose-1",
+        "pratica-diaria-1",
+        "formas-pensamento-1",
+        "metacognicao-1"
+      ]
     }
   ],
   "praticas": [
@@ -3204,6 +3827,18 @@
       ],
       "instrucoes": "1. Reserve 5 min ao final do dia\n2. Pergunte: 'Hoje vivi de acordo com o que sei?'\n3. Onde agi no automático? Onde estive consciente?\n4. Decida UM ajuste para o dia seguinte",
       "duracao": 5,
+      "frequencia": "diaria"
+    },
+    {
+      "id": "pratica-7",
+      "nome": "Sentir o Campo",
+      "saberes": [
+        "coracao-1",
+        "coracao-2",
+        "ether-1"
+      ],
+      "instrucoes": "Pés descalços no chão, mãos no coração. Respire pelo coração (5s inspira, 5s expira) por 1 minuto. Ative gratidão ou amor no peito e sinta a expansão. Perceba a esfera de energia (~1 metro) ao redor do corpo a mudar com a respiração e a emoção. Pergunte: 'Como está a energia que estou emitindo agora?' Ancore os pés na Terra, irradie a energia do coração para o ambiente e feche agradecendo.",
+      "duracao": 10,
       "frequencia": "diaria"
     }
   ],
@@ -3283,6 +3918,36 @@
         "titulo": "1 Ano em 12 Semanas",
         "autor": "Michael Lennington",
         "ano": 2013
+      },
+      {
+        "titulo": "Stalking the Wild Pendulum",
+        "autor": "Itzhak Bentov",
+        "ano": 1977
+      },
+      {
+        "titulo": "Formas de Pensamento (Thought-Forms)",
+        "autor": "Annie Besant e C.W. Leadbeater",
+        "ano": 1901
+      },
+      {
+        "titulo": "Iniciação ao Hermetismo",
+        "autor": "Franz Bardon",
+        "ano": 1956
+      },
+      {
+        "titulo": "Autodefesa Psíquica",
+        "autor": "Dion Fortune",
+        "ano": 1930
+      },
+      {
+        "titulo": "O Livro dos Médiuns",
+        "autor": "Allan Kardec",
+        "ano": 1861
+      },
+      {
+        "titulo": "O Lado Ativo do Infinito",
+        "autor": "Carlos Castaneda",
+        "ano": 1998
       }
     ],
     "links": [
@@ -3465,6 +4130,21 @@
         "saberes_relacionados": [
           "conhecimento-antigo-mapas-sabedoria"
         ]
+      },
+      {
+        "id": "audio-011",
+        "titulo": "A Filosofia do Pneuma na Banda Tool",
+        "categoria": "vida-verdadeira",
+        "tags": [
+          "pneuma",
+          "tool",
+          "musica",
+          "filosofia"
+        ],
+        "arquivo": "pneuma/audio/A_filosofia_do_Pneuma_na_banda_Tool.mp3",
+        "saberes_relacionados": [
+          "vida-verdadeira-2"
+        ]
       }
     ],
     "videos": [
@@ -3523,6 +4203,21 @@
         ],
         "arquivo": "03_historia-cultura/O BRASIL ANTES DE 1500：  A HISTÓRIA QUE VOCÊ NUNCA APRENDEU.mp4",
         "saberes_relacionados": []
+      },
+      {
+        "id": "video-005",
+        "titulo": "Pneuma: Filosofia e Rock",
+        "categoria": "filosofia-consciencia",
+        "tags": [
+          "pneuma",
+          "tool",
+          "rock",
+          "filosofia"
+        ],
+        "arquivo": "pneuma/video/Pneuma__Filosofia_e_Rock.mp4",
+        "saberes_relacionados": [
+          "vida-verdadeira-2"
+        ]
       }
     ]
   }
